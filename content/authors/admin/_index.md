@@ -111,10 +111,9 @@ You can find my CV [here][CV] and a list of events I participated in [here][acti
 
 ### Upcoming Events
 
-- Jul 19-23, 2027: I will give a series of lectures on *Asymptotic series and resurgence* at the **Amplitudes School 2027**, Johannes Gutenberg Universität Mainz, Germany.
+- Jul 19-23, 2027: I will give a series of lectures on *Asymptotic series and resurgence* at the [Amplitudes School 2027][amplitudes], Johannes Gutenberg Universität Mainz, Germany.
 - Feb 10, 2026: I will give a [SEED seminar][seed] at the Laboratoire de Physique Théorique et Hautes Energies, Sorbonne Université, France.
-- Jan 25-29, 2027: I will give a talk at the **Conference on Resurgence Theory in Mathematical Physics**, Tsinghua Sanya International Mathematics Forum, China.
-- Dec 7, 2026: I am co-organising the one-day workshop [XMath Physics Day][XMPD] at the Laboratoire de Mathématiques d'Orsay, Université Paris-Saclay, France.
+- Jan 25-29, 2027: I will give a talk at the [Conference on Resurgence Theory in Mathematical Physics][TSIMF], Tsinghua Sanya International Mathematics Forum, China.
 
 [CV]: files/CV.pdf
 [activities]: files/CV_events.pdf
@@ -128,5 +127,6 @@ You can find my CV [here][CV] and a list of events I participated in [here][acti
 [FWIS]: https://www.academie-sciences.fr/35-chercheuses-davenir-recompensees-par-le-20e-prix-loreal-unesco-pour-les-femmes-et-la-science
 [IHES-article]: https://www.ihes.fr/en/claudia-rella-laureate-2/
 
-[XMPD]: https://indico.math.cnrs.fr/event/17422/
+[TSIMF]: https://tsimf.tsinghua.edu.cn/info/1630/1946.htm
 [seed]: https://seedseminar.pages.math.cnrs.fr
+[amplitudes]: https://scattering-amplitudes.mpp.mpg.de/welcome/#home
