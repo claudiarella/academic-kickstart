@@ -109,6 +109,7 @@ My work focuses on the mathematical structures and dualities arising in quantum 
 
 You can find my CV [here][CV] and a list of events I participated in [here][activities].
 
+
 ### Upcoming Events
 
 - Jul 19-23, 2027: I will give a series of lectures on *Asymptotic series and resurgence* at the [Amplitudes School 2027][amplitudes], Johannes Gutenberg Universität Mainz, Germany.
